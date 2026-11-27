@@ -1,3 +1,30 @@
+# Python cache
 *.pyc
 *.pyo
 __pycache__/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Python packaging
+*.egg-info/
+build/
+dist/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Local research data and outputs
+data/
+outputs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
